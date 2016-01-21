@@ -3,3 +3,7 @@
 * En osaaaaaa
 * En vieläkään osaa
 * [Pöö](Pöö)
+
+| Otus | nimi | paino | korkeus |
+|:--:|:--:|:--:|:--:|
+| Lammas | Mauri | 55kg | 57cm |
