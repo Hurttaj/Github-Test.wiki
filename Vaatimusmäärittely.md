@@ -354,3 +354,5 @@ Toiminnallisuudet ja toteuttamisjärjestys
 # Lähteitä
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+
+![](https://www.lucidchart.com/publicSegments/view/cf06a485-cc95-4606-8576-8ee46daaf118/image.png)
